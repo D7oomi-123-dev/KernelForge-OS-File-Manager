@@ -1,5 +1,3 @@
----
-
 # KernelForge: Isolated Operating System File Management System
 
 **Course:** Operating Systems
